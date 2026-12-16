@@ -24,10 +24,10 @@ Welcome! This repository hosts my validated algorithmic solutions, automatically
 ## ⏱️ Time-Frame Analytics (Recruiter Dashboard)
 
 ### 📅 Past 7 Days (Velocity: 50 Problems)
-* **Core Topics Mastered This Week:** 📈 `Array (26)` 📈 `General (8)` 📈 `String (7)` 📈 `Math (3)` 📈 `Tree (3)` 📈 `Graph (3)` 📈 `Linked List (2)` 📈 `Trie (1)`
+* **Core Topics Mastered This Week:** 📈 `Array (26)` 📈 `General (8)` 📈 `String (7)` 📈 `Graph (3)` 📈 `Tree (3)` 📈 `Math (3)` 📈 `Linked List (2)` 📈 `Trie (1)`
 
 ### 📅 Past 30 Days (Velocity: 50 Problems)
-* **Core Topics Mastered This Month:** 📈 `Array (26)` 📈 `General (8)` 📈 `String (7)` 📈 `Math (3)` 📈 `Tree (3)` 📈 `Graph (3)` 📈 `Linked List (2)` 📈 `Trie (1)`
+* **Core Topics Mastered This Month:** 📈 `Array (26)` 📈 `General (8)` 📈 `String (7)` 📈 `Graph (3)` 📈 `Tree (3)` 📈 `Math (3)` 📈 `Linked List (2)` 📈 `Trie (1)`
 
 ---
 
